@@ -54,7 +54,7 @@ dependencies {
     implementation 'com.google.code.gson:gson:2.13.2'
 
     implementation 'com.github.MojoLauncher:alsoft-android-aar:f369161d5f'
-    implementation 'com.github.MojoLauncher:LTW:abd4672c6a'
+    implementation 'com.github.MojoLauncher:LTW:0d2adfb90f'
     implementation project(":glfw:android-gradle")
     implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
 }
